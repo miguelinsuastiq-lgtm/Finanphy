@@ -1103,17 +1103,17 @@ const Clasificacion: React.FC = () => {
                   onClick={handleModalEdit}
                   className="bg-amber-500 text-white px-3 py-1.5 rounded-md text-sm"
                 >
-                  Editar
+                  Ver Pdf
                 </button>
                 <button
                   onClick={handleModalDelete}
-                  className="bg-red-500 text-white px-3 py-1.5 rounded-md text-sm"
+                  className="bg-amber-500 text-white px-3 py-1.5 rounded-md text-sm"
                 >
-                  Eliminar
+                  Descargar PDF
                 </button>
                 <button
                   onClick={closeModal}
-                  className="bg-slate-100 px-3 py-1.5 rounded-md text-sm"
+                  className="bg-red-500 text-white px-3 py-1.5 rounded-md text-sm"
                 >
                   Cerrar
                 </button>
